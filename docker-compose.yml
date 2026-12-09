@@ -8,3 +8,4 @@ services:
     ports:
       - "${APP_PORT:-5173}:80"
     restart: unless-stopped
+    mem_limit: 256m
